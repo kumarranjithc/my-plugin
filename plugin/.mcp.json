@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "my-plugin": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/bin/win-x64/MyMcpPlugin.exe"
+    }
+  }
+}

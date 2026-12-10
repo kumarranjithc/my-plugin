@@ -1,0 +1,6 @@
+{
+  "name": "my-plugin",
+  "version": "1.0.0",
+  "description": "A starter C# MCP server with hello, add, time and config tools.",
+  "author": { "name": "Ranjith Kumar" }
+}

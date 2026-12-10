@@ -1,0 +1,5 @@
+# Build output of the project itself (the packaged plugin/bin is kept on purpose)
+/bin/
+/obj/
+.vs/
+*.user

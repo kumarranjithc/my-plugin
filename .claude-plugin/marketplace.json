@@ -1,0 +1,11 @@
+{
+  "name": "my-mcp-plugin-marketplace",
+  "owner": { "name": "Ranjith Kumar" },
+  "plugins": [
+    {
+      "name": "my-plugin",
+      "source": "./plugin",
+      "description": "A starter C# MCP server with hello, add, time and config tools."
+    }
+  ]
+}
